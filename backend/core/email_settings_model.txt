@@ -1,0 +1,28 @@
+# EmailSettings model for admin email configuration
+# Add this to the end of core/models.py
+
+from django.db import models
+
+class EmailSettings(models.Model):
+    """Admin-configurable SMTP email settings"""
+    smtp_host = models.CharField(max_length=255, default='smtp.gmail.com', help_text="SMTP server host")
+    smtp_port = models.IntegerField(default=587, help_text="SMTP server port")
+    smtp_username = models.CharField(max_length=255, blank=True, help_text="SMTP username/email")
+    smtp_password = models.CharField(max_length=255, blank=True, help_text="SMTP password")
+    smtp_use_tls = models.BooleanField(default=True, help_text="Use TLS encryption")
+    from_email = models.EmailField(default='noreply@ctkcatholic.org', help_text="From email address")
+    from_name = models.CharField(max_length=100, default='Christ The King Catholic Church', help_text="From name")
+    updated_at = models.DateTimeField(auto_now=True)
+    
+    class Meta:
+        verbose_name = "Email Setting"
+        verbose_name_plural = "Email Settings"
+    
+    def __str__(self):
+        return f"Email Settings - {self.smtp_host}"
+    
+    @classmethod
+    def get_settings(cls):
+        """Get or create email settings"""
+        settings, created = cls.objects.get_or_create(pk=1)
+        return settings

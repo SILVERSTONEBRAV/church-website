@@ -1,0 +1,230 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Georgia&display=swap');
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: #F8F9FA;
+  /* White */
+  color: #343A40;
+  /* Dark Gray */
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Georgia', serif;
+  color: #4B2E5A;
+  /* Purple */
+}
+
+.navbar {
+  background-color: #4B2E5A !important;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand,
+.nav-link {
+  color: #D4A017 !important;
+  /* Gold */
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #F8F9FA !important;
+  /* White */
+}
+
+footer {
+  background-color: #4B2E5A !important;
+  color: #D4A017;
+}
+
+.btn-outline-warning {
+  border-color: #D4A017;
+  color: #D4A017;
+}
+
+.btn-outline-warning:hover {
+  background-color: #D4A017;
+  color: #fff;
+}
+
+.card {
+  border: 1px solid #2E5A2E;
+  /* Green accent */
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.hero {
+  background-color: #4B2E5A;
+  color: #F8F9FA;
+  padding: 4rem 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::after {
+  content: '✝';
+  font-size: 10rem;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0.1;
+  color: #D4A017;
+}
+
+.react-calendar {
+  width: 100%;
+  max-width: 800px;
+  background: #F8F9FA;
+  border: 1px solid #4B2E5A;
+  border-radius: 10px;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.react-calendar__tile--active {
+  background: #D4A017 !important;
+  color: white !important;
+}
+
+.react-calendar__tile--has-events {
+  position: relative;
+}
+
+.react-calendar__tile--has-events::after {
+  content: '';
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  width: 8px;
+  height: 8px;
+  background: #2E5A2E;
+  border-radius: 50%;
+}
+
+/* Dark Mode Styles */
+body.dark-mode {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+body.dark-mode .card {
+  background-color: #1e1e1e;
+  border-color: #333;
+  color: #e0e0e0;
+}
+
+body.dark-mode .list-group-item {
+  background-color: #1e1e1e;
+  border-color: #333;
+  color: #e0e0e0;
+}
+
+body.dark-mode .form-control,
+body.dark-mode .form-select {
+  background-color: #2d2d2d;
+  border-color: #444;
+  color: #e0e0e0;
+}
+
+body.dark-mode .form-control:focus,
+body.dark-mode .form-select:focus {
+  background-color: #333;
+  border-color: #D4A017;
+  color: #fff;
+}
+
+body.dark-mode .table {
+  color: #e0e0e0;
+}
+
+body.dark-mode .table-hover tbody tr:hover {
+  color: #fff;
+  background-color: #333;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode h6 {
+  color: #D4A017;
+}
+
+body.dark-mode .text-muted {
+  color: #aaa !important;
+}
+
+body.dark-mode .bg-light {
+  background-color: #1e1e1e !important;
+}
+
+body.dark-mode .modal-content {
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+}
+
+body.dark-mode .dropdown-menu-dark {
+  background-color: #1e1e1e;
+  border-color: #333;
+}
+
+body.dark-mode .dropdown-item {
+  color: #e0e0e0;
+}
+
+body.dark-mode .dropdown-item:hover {
+  background-color: #333;
+  color: #D4A017;
+}
+
+/* Dropdown Menu Visibility Fixes */
+.dropdown-menu {
+  background-color: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  border-radius: 0.375rem;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+  z-index: 1050;
+}
+
+.dropdown-item {
+  color: #212529;
+  padding: 0.5rem 1rem;
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+  background-color: #4B2E5A;
+  color: #D4A017;
+}
+
+/* Dark dropdown menu (when darkMode class is applied) */
+.dropdown-menu-dark {
+  background-color: #2d2d2d;
+  border-color: #444;
+}
+
+.dropdown-menu-dark .dropdown-item {
+  color: #e0e0e0;
+}
+
+.dropdown-menu-dark .dropdown-item:hover,
+.dropdown-menu-dark .dropdown-item:focus {
+  background-color: #4B2E5A;
+  color: #D4A017;
+}
